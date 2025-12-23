@@ -1,0 +1,225 @@
+/* Responsive section */
+
+/* Laptop device: 1025 - 1200 */
+@media screen and (max-width: 1200px) {
+    #featured-content h1 {
+        font-size: 30px;
+    }
+
+    #featured-content p {
+        font-size: 12px;
+    }
+
+    #featured-content h2 {
+        font-size: 24px;
+    }
+
+    .featured-btn {
+        padding: 12px 22px;
+        font-size: 20px;
+    }
+
+    #featured-image img {
+        max-width: 330px;
+    }
+
+    #featured-content {
+        margin-right: 0px;
+    }
+
+
+    .card-1,
+    .card-2,
+    .card-3 {
+        padding: 20px 150px 20px 20px;
+        font-size: 24px;
+    }
+
+    .card-1 {
+        background-image: url('image/category-watch.png');
+        background-position: 160px center;
+        background-size: 50px;
+    }
+
+    .card-2 {
+        background-image: url('image/category-bag.png');
+        background-position: 140px center;
+        background-size: 60px;
+    }
+
+    .card-3 {
+        background-image: url('image/category-shoe.png');
+        background-position: 130px center;
+        background-size: 100px;
+    }
+
+    .shoe-card img,
+    .backpack-card img {
+        max-width: 240px;
+    }
+
+    #shoes-box,
+    #backpack-box {
+        gap: 5px;
+    }
+
+}
+
+
+/* Tablet device: 769 - 1024 */
+@media screen and (max-width: 1024px) {
+    #featured-content p {
+        font-size: 10px;
+    }
+
+    #featured-content h2 {
+        font-size: 22px;
+    }
+
+    .featured-btn {
+        padding: 8px 16px;
+        font-size: 18px;
+    }
+
+    #featured-image img {
+        max-width: 300px;
+    }
+
+
+    .shoe-card img,
+    .backpack-card img {
+        max-width: 225px;
+    }
+
+
+    .commentbox-btn input[type='email'] {
+        border-radius: 12px;
+        box-shadow: 2px 4px 8px rgb(0, 0, 0, 0.3);
+    }
+
+    .commentbox-btn button {
+        padding: 8px 30px;
+        border-radius: 12px;
+        font-size: 18px;
+        color: #000000;
+    }
+}
+
+
+/* Mobile device landscape: 569 - 768 */
+@media screen and (max-width: 768px) {
+    #featured-container {
+        flex-direction: column;
+    }
+
+    #featured-content h1 {
+        font-size: 30px;
+        margin-top: 20px;
+    }
+
+    #featured-image img {
+        max-width: 250px;
+    }
+
+    .featured-btn {
+        padding: 8px 16px;
+        font-size: 15px;
+    }
+
+    #featured-content h2 {
+        font-size: 18px;
+    }
+
+    #featured-content {
+        margin: 0 50px;
+    }
+
+
+    #category-box {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card-1 {
+        background-position: 170px center;
+    }
+
+    .card-2 {
+        background-position: 160px center;
+    }
+
+    .card-3 {
+        background-position: 130px center;
+    }
+
+
+    #shoes-box,
+    #backpack-box {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .shoe-card,
+    .backpack-card {
+        text-align: center;
+        max-width: 80%;
+    }
+
+
+    .commentbox-btn input[type='email'] {
+        padding: 12px 30px;
+        max-width: 100%;
+    }
+}
+
+
+/* Mobile device portrait: 320 - 568 */
+@media screen and (max-width: 568px) {
+    #header-container .logo img {
+        max-width: 120px;
+    }
+
+    #header-container .menu img {
+        max-width: 30px;
+    }
+
+    #featured-content h1 {
+        font-size: 25px;
+    }
+
+    #featured-image img {
+        max-width: 200px;
+    }
+
+    .featured-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    #featured-content h2 {
+        font-size: 16px;
+    }
+
+
+    .shoe-card,
+    .backpack-card {
+        text-align: center;
+        max-width: 100%;
+    }
+
+
+    #commentbox-content h2 {
+        font-size: 16px;
+    }
+    #commentbox-content p {
+        font-size: 12px;
+    }
+    .commentbox-btn input[type='email'] {
+        padding: 8px 16px;
+    }
+    .commentbox-btn button {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
